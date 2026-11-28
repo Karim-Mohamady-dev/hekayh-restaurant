@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-arabic: "Amiri", "Playfair Display", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: #fdf6ec; color: #451a03; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, span, dd { text-wrap: pretty; }
+
+.font-display { font-family: var(--font-serif); }
+.font-arabic { font-family: var(--font-arabic); }
+.ease-base { transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes steam-rise {
+  0% { opacity: 0; transform: translateY(6px) scaleX(1); }
+  35% { opacity: 0.7; }
+  100% { opacity: 0; transform: translateY(-26px) scaleX(1.6); }
+}
+@keyframes drawer-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.96) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.fade-in { animation: fade-in 0.6s ease-out both; }
+.float-soft { animation: float-soft 4s ease-in-out infinite; }
+.steam { animation: steam-rise 3s ease-in-out infinite; }
+.steam-2 { animation: steam-rise 3s ease-in-out 1s infinite; }
+.steam-3 { animation: steam-rise 3s ease-in-out 2s infinite; }
+.drawer-in { animation: drawer-in 0.3s ease-out both; }
+.pop-in { animation: pop-in 0.35s ease-out both; }
+
+[dir="rtl"] .drawer-in {
+  animation-name: drawer-in-rtl;
+}
+@keyframes drawer-in-rtl {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-in, .float-soft, .steam, .steam-2, .steam-3, .drawer-in, .pop-in { animation: none; }
+}
