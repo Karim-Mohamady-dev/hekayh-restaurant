@@ -1,1 +1,261 @@
-{"cart":{"add":"Add to order","added":"Added to your order","checkout":"Checkout — Demo","clear":"Clear order","confirmBody":"This is a demo order. No payment was taken and no food is really on its way — but the kitchen is warm and the stories are real.","confirmTitle":"Order placed — demo!","continue":"Keep browsing","demoNote":"Demo checkout: no payment is taken and nothing is really ordered.","empty":"Your order is empty.","emptyHint":"Add a dish from the menu to start your story.","method":"How would you like it?","methodDelivery":"Delivery","methodError":"Please choose pickup or delivery.","methodPickup":"Collect from the restaurant","name":"Your name","nameError":"Please enter your name.","orderNumber":"Demo order","phone":"Phone number","phoneError":"Please enter a valid phone number (at least 7 digits).","placeOrder":"Place demo order","qty":"Quantity","remove":"Remove","subtotal":"Subtotal","title":"Your Order","total":"Total"},"common":{"close":"Close","demo":"Demo","language":"العربية"},"footer":{"address":"14 Storyteller Lane, Old Town — the house with the amber lanterns","contactTitle":"Find us","demo":"Demo site — all dishes, prices and details are for demonstration only. No real orders or reservations are taken.","hours":"Daily, 12:00 – 23:00 · Kitchen closes 22:30 · Friday storytelling night from 19:00","hoursTitle":"Opening hours","rights":"HEKAYH · حكاية. All rights reserved.","tagline":"Every dish tells a story — come hungry, leave with one."},"hero":{"badge":"HEKAYH · حكاية · Arabic storytelling restaurant · Est. 1987","ctaMenu":"Explore the menu","ctaReserve":"Book a table","plateLabel":"The storyteller's tagine — steaming, spiced, shared","sub":"A warm table in the old town where family recipes, street tales and three generations of cooks meet on one plate.","titleA":"Every dish","titleB":"tells a story."},"menu":{"add":"Add","cats":{"desserts":"Desserts","drinks":"Drinks","mains":"Mains","starters":"Starters"},"items":{"basbousa":{"desc":"Semolina cake soaked in orange-blossom syrup, toasted almonds on top.","name":"Basbousa"},"fattoush":{"desc":"Crisp bread, sumac, cucumber, tomato and mint with lemon-olive oil.","name":"Fattoush"},"foul":{"desc":"Slow-cooked fava beans, olive oil, lemon and cumin, warm baladi bread.","name":"Foul Medames"},"hummus":{"desc":"Silky chickpeas, tahini, olive oil and a pinch of paprika.","name":"Hummus Bil Tahini"},"kabsa":{"desc":"Fragrant saffron rice, slow-roasted chicken, almonds and raisins.","name":"Chicken Kabsa"},"karkadeh":{"desc":"Iced hibiscus tea, deep red, sweetened just enough.","name":"Karkadeh"},"koshari":{"desc":"Lentils, rice, pasta, chickpeas and crispy onions under spiced tomato sauce.","name":"Koshari"},"kunafa":{"desc":"Crisp shredded pastry, soft cheese, pistachio and warm syrup.","name":"Kunafa"},"mango":{"desc":"Fresh mango blended thick, no added sugar unless you ask.","name":"Mango Juice"},"mintTea":{"desc":"Green tea poured high, fresh mint and pine nuts.","name":"Mint Tea"},"molokhia":{"desc":"Grandmother's green molokhia with garlic, lemon and rice.","name":"Molokhia"},"sambousek":{"desc":"Golden pastry parcels filled with spiced cheese and herbs.","name":"Sambousek"},"tagine":{"desc":"Slow-braised lamb, apricots, almonds and preserved lemon.","name":"Lamb Tagine"},"ummAli":{"desc":"Warm puff pastry, milk, nuts and raisins, baked until golden.","name":"Umm Ali"}},"sub":"Fourteen dishes from the family book — starters to share, mains to gather around, sweets and drinks to linger over.","tags":{"chef":"Chef's pick","spicy":"Spicy","veg":"Vegetarian"},"title":"The Menu"},"nav":{"menu":"Menu","order":"Your order","reserve":"Reserve","signature":"Signature Dishes","story":"Story","top":"Top"},"reserve":{"cancel":"Cancel booking","cancelled":"Booking cancelled.","chooseTime":"Choose a time","date":"Date","empty":"No bookings yet. Book a table above and it will appear here.","errors":{"datePast":"Please choose today or a future date.","dateRequired":"Please choose a date.","guests":"Guests must be between 1 and 12.","name":"Please enter your name.","phone":"Please enter a valid phone number (at least 7 digits).","time":"Please choose a time slot."},"guests":"Guests","myTitle":"My Reservations","name":"Your name","phone":"Phone number","refLabel":"Booking reference","sub":"Pick a date, a time and your party size. Your booking is saved on this device only — demo, no real table is held.","submit":"Confirm booking","success":"Table booked! Show this reference at the door.","time":"Time","title":"Book a Table"},"signature":{"dishes":{"koshari":{"full":"In the old days the hakawati — the storyteller — sat at the corner of the square with a bowl of koshari and a crowd at his feet. He would pause at the best part of the tale, take one slow bite, and the whole square would hold its breath. Our koshari is built the same way: layer by layer, lentils over rice over pasta, until the last spoonful — the one with the crispy onions — lands like the punchline of a good story.","name":"Koshari of the Storytellers","short":"Lentils, rice, pasta and crispy onions — the street dish the old storytellers ate between tales.","tagline":"The street dish of the hakawati"},"kunafa":{"full":"Every Ramadan the night market in our grandmother's street smelled of syrup and orange blossom. The kunafa seller worked by lamplight, his hands moving faster than the eye could follow, and children pressed their faces to the glass to watch the cheese melt. We still make it the slow way: shredded pastry crisped in ghee, soft cheese in the middle, pistachio on top, syrup poured hot so it sings when it hits the plate.","name":"Kunafa of the Night Market","short":"Crisp pastry, melted cheese, pistachio — the sweet the night market smelled of every Ramadan.","tagline":"The sweet of Ramadan nights"},"molokhia":{"full":"In 1962 our grandmother crossed the Nile with a suitcase, a wedding dress and a pot of molokhia wrapped in cloth so it would stay warm. She cooked it the same way every Friday for sixty years: garlic fried until it smells like home, lemon squeezed at the last second, and the pot never, ever left uncovered while the leaves went in. This is that pot, that recipe, that Friday — served with rice and a story, as it should be.","name":"Grandmother's Molokhia","short":"The recipe that crossed the Nile with our grandmother in 1962 — garlic, lemon and sixty Fridays of practice.","tagline":"The recipe that crossed the Nile"},"tagine":{"full":"The tagine came to us from two cities at once. In Fez a cook taught our uncle to seal the lamb with apricots and almonds; in Cairo his wife taught him to finish it with preserved lemon and a spoon of honey. For years the family argued about which city owned the dish — until one evening, over a single pot, everyone agreed it belonged to both. We cook it the same way: low, slow, and settled by eating, not arguing.","name":"The Tagine of Two Cities","short":"Fez gave it apricots and almonds; Cairo gave it preserved lemon. One pot settled the argument.","tagline":"Fez and Cairo in one pot"}},"hideStory":"Hide the story","readStory":"Read the story","sub":"Four dishes, four stories. Each one has been told at this table for decades — tap to hear the whole tale.","title":"Signature Dishes"},"story":{"p1":"HEKAYH began in 1987 as a six-table room above a bookshop, where our grandmother cooked for the storytellers who gathered downstairs. She believed a meal without a story was only half a meal — so every dish on our menu still arrives with the tale that made it.","p2":"Today three generations cook in the same kitchen. The recipes are written in a notebook with pages stained by turmeric and time, and the dining room still keeps a storyteller's chair by the door — every Friday night, someone sits in it and tells a tale while the tagines steam.","p3":"Come for the food, stay for the story. That is the whole idea of HEKAYH — حكاية — and it has not changed in nearly forty years.","stats":{"est":{"label":"Serving stories since","value":"1987"},"generations":{"label":"Generations in the kitchen","value":"3"},"recipes":{"label":"Family recipes","value":"42"}},"sub":"From a six-table room above a bookshop to the warmest table in the old town.","title":"Our Story"}}
+{
+  "nav": {
+    "product": "The menu",
+    "features": "The kitchen",
+    "how": "Booking",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Book a table",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Eight dishes a day · wood oven",
+    "title": "Every dish tells a story",
+    "subtitle": "A small Levantine kitchen in Cairo. Eight dishes a day, a wood oven that is lit at eleven, and a menu that says where each plate comes from, in Arabic and English, without a paragraph of poetry about the olive oil.",
+    "proof": "8 dishes · 26 seats · one sitting at 8pm",
+    "trust": "Open since 2019, still the same two cooks",
+    "photoAlt": "A table of Levantine dishes",
+    "caption": "Today's eight, on the pass"
+  },
+  "panel": {
+    "label": "Today",
+    "note": "The menu changes with what the market has, so it is written at eleven every morning.",
+    "items": [
+      {
+        "name": "Fattet hummus",
+        "meta": "Beirut · the dish my grandmother made on Fridays",
+        "value": "EGP 180"
+      },
+      {
+        "name": "Kibbeh nayyeh",
+        "meta": "Aleppo · lamb minced to order, with mint",
+        "value": "EGP 240"
+      },
+      {
+        "name": "Freekeh with lamb",
+        "meta": "Damascus · smoked green wheat, six hours",
+        "value": "EGP 320"
+      },
+      {
+        "name": "Knafeh",
+        "meta": "Nablus · cheese from the shop next door",
+        "value": "EGP 150"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "8",
+        "label": "dishes on the menu, written daily"
+      },
+      {
+        "value": "26",
+        "label": "seats, one sitting at eight"
+      },
+      {
+        "value": "11am",
+        "label": "when the wood oven is lit"
+      },
+      {
+        "value": "2",
+        "label": "cooks, the same two since 2019"
+      }
+    ],
+    "note": "Nothing is fried in advance, so the last table eats as well as the first."
+  },
+  "problem": {
+    "eyebrow": "Why HEKAYH",
+    "title": "Menus with forty dishes and no story",
+    "text": "A laminated menu with forty items means a freezer, a fryer and nothing that tastes of anywhere. We would rather cook eight things properly and tell you which city each one came from.",
+    "items": [
+      {
+        "title": "Eight dishes, daily",
+        "text": "The menu is written at eleven after the market, so what is on it is what was good that morning."
+      },
+      {
+        "title": "A city on every line",
+        "text": "Beirut, Aleppo, Damascus, Nablus. Each dish says where it is from and who in the family cooked it."
+      },
+      {
+        "title": "One sitting",
+        "text": "Eight o'clock, twenty-six seats, no second turn. Nobody is waiting for your table."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "The kitchen",
+    "title": "How the kitchen runs",
+    "items": [
+      {
+        "title": "The wood oven",
+        "text": "Lit at eleven, hot by one, and used for the bread, the kibbeh and the knafeh."
+      },
+      {
+        "title": "The market",
+        "text": "Bab El Louk at eight in the morning, and the menu is decided on the walk back."
+      },
+      {
+        "title": "The mincing",
+        "text": "Kibbeh nayyeh is minced to order, which is why it is the first thing to run out."
+      },
+      {
+        "title": "The freekeh",
+        "text": "Smoked green wheat, cooked with lamb for six hours, started the night before."
+      },
+      {
+        "title": "The bread",
+        "text": "Two hundred loaves a day, baked in the oven, and whatever is left goes home with the staff."
+      },
+      {
+        "title": "The two cooks",
+        "text": "Hala and Samer, the same two since the first week, and one of them is always on the pass."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Booking",
+    "title": "Booking a table",
+    "items": [
+      {
+        "title": "Pick a day",
+        "text": "Tuesday to Saturday, one sitting at eight. The menu for that day goes up at eleven."
+      },
+      {
+        "title": "Tell us what you cannot eat",
+        "text": "One line at booking is enough, and the kitchen adjusts the eight dishes rather than making you a separate plate."
+      },
+      {
+        "title": "Come hungry",
+        "text": "Eight dishes for the table, served as they come out of the oven, and the knafeh at the end."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Guests",
+    "title": "What guests say",
+    "items": [
+      {
+        "quote": "The freekeh tasted like the one my mother makes, which is the highest thing I can say about a restaurant. We booked again before we left.",
+        "name": "Rania Haddad",
+        "role": "Regular since 2021",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Eight dishes, one sitting, no rush. I have not eaten anywhere in Cairo that feels this calm on a Saturday.",
+        "name": "Youssef Ghali",
+        "role": "Zamalek",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "What a dinner costs",
+    "subtitle": "Eight dishes for the table, bread, and the knafeh. Wine and ayran separately.",
+    "monthly": "Per person",
+    "yearly": "The table",
+    "yearlyNote": "Minimum four",
+    "note": "Prices in EGP, service included.",
+    "popular": "Most tables",
+    "tiers": [
+      {
+        "name": "Dinner",
+        "desc": "Eight dishes, per person",
+        "priceMonthly": "EGP 780",
+        "priceYearly": "EGP 3,120",
+        "period": "per person",
+        "features": [
+          "Eight dishes",
+          "Bread from the oven",
+          "Knafeh",
+          "Service included"
+        ],
+        "cta": "Book a table"
+      },
+      {
+        "name": "With wine",
+        "desc": "Dinner and a bottle for two",
+        "priceMonthly": "EGP 1,650",
+        "priceYearly": "EGP 3,300",
+        "period": "for two",
+        "features": [
+          "Everything in dinner",
+          "A bottle of Lebanese red",
+          "Or ayran, if you prefer"
+        ],
+        "cta": "Book a table"
+      },
+      {
+        "name": "The whole room",
+        "desc": "26 seats, one night",
+        "priceMonthly": "EGP 24,000",
+        "priceYearly": "EGP 24,000",
+        "period": "one night",
+        "features": [
+          "The room for the evening",
+          "Menu written for you",
+          "Two cooks, one pass",
+          "Knafeh at the end"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you book",
+    "items": [
+      {
+        "q": "Is the menu the same every day?",
+        "a": "No. It is written at eleven each morning from what the market had, and four dishes stay because people would riot."
+      },
+      {
+        "q": "Can you do vegetarian?",
+        "a": "Yes, three of the eight are vegetarian most days, and the kitchen adjusts the rest of the table's menu rather than plating you something separate."
+      },
+      {
+        "q": "Do you take walk-ins?",
+        "a": "If a table is free at eight, yes. Most nights there is not one, so book."
+      }
+    ]
+  },
+  "final": {
+    "title": "Book a table",
+    "text": "Eight dishes, one sitting at eight, twenty-six seats.",
+    "cta": "Book a table",
+    "note": "Tuesday to Saturday · One sitting · Menu at 11am",
+    "photoAlt": "A wood oven with bread inside"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Book a table",
+    "errorRequired": "Enter your email to book a table.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. We will confirm your table by email today.",
+    "privacyNote": "We use your email only for the booking."
+  },
+  "footer": {
+    "tagline": "A small Levantine kitchen in Cairo: eight dishes a day, a wood oven and a story on every line.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. HEKAYH keeps your booking details only.",
+    "termsText": "This is a demo terms notice. Tables are held for fifteen minutes and cancelled by email if you cannot make it."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your last booking.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Today's menu",
+    "backTop": "Back to top"
+  }
+}
